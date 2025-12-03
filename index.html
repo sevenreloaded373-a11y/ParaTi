@@ -1,0 +1,127 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Altiplano de Mañana</title>
+
+<style>
+/* Ajuste de zoom */
+html {
+    zoom: 75%;
+}
+
+/* Base */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    overflow: hidden; /* Mantenemos overflow: hidden por si acaso */
+    
+    /* Fondo */
+    background-image: url("imagenes/image.png"); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    font-family: "Georgia", serif;
+    color: white;
+}
+
+/* oscurecer fondo ligeramente (difuminado 25% visual) */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.25);
+    z-index: 1;
+}
+
+/* contenedor centrado del poema */
+.contenedor {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    z-index: 2;
+    width: 90%;
+    max-width: 900px;
+}
+
+/* título */
+h1 {
+    margin-bottom: 20px;
+    font-size: 36px;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.6);
+}
+
+/* poema - respetando saltos de línea y formato */
+.poem {
+    font-size: 18px;
+    line-height: 1.35;
+    white-space: pre-wrap;
+    text-align: center;
+}
+
+/* ⚠️ EL CSS para #particles ha sido eliminado. */
+</style>
+
+</head>
+<body>
+
+<div class="overlay"></div>
+
+<div class="contenedor">
+    <h1>El Altiplano de Mañana</h1>
+    <div class="poem">
+Miro en la brisa del Altiplano, miro en la sonrisa de tu bienestar.
+Alegre, orgulloso y sin pensar.
+
+Mente intranquila es lo que a veces tenés.
+Me pregunto si comparto culpa de que sea así.
+No entiendo mis sentimientos negativos,
+como tampoco a veces entiendo amarte.
+
+Estoy orgulloso de vos,
+enamorado de tu mirada,
+atrapado en los brazos que nunca tuve y que contigo vi.
+Fuiste y siempre serás mi amada.
+
+No entiendo vivir,
+no entiendo la vida,
+no entiendo reír y llorar como los demás.
+Pero sí entiendo en vos esos pensamientos
+que me confirman que de verdad me amás.
+No entiendo por qué es a mí a quien mirás.
+
+Bronca es lo que siento cuando vos no lo tenés todo,
+porque siento que vos lo sos todo para mí
+y no podés estar sin algo.
+Te amo sin saber el por qué ni cuándo.
+Mi amor es eterno,
+y mi sinceridad nace de un pensamiento
+que no entiende cómo alguien puede ser tan especial.
+
+Sos todo lo que nunca soñé,
+porque pensé que nunca lo merecería.
+Hoy estas palabras no son solo para vos:
+me incluyo como destinatario de este escrito,
+porque sigo viendo en vos, mi amorcito,
+el recordatorio de que los grises no son tan grises como pensé.
+
+Que el cielo azul, por momentos,
+parece teñirse de lavanda.
+Así como mis ojos no solo se tiñen de lágrimas,
+sino también de alegría y esperanza.
+
+Mi amorcito,
+mi colorcito,
+mi cariñito hecho carne.
+    </div>
+</div>
+
+</body>
+</html>
